@@ -6,7 +6,7 @@ const IGNORAR = [/linkedin\.com/];
 const TENTATIVAS = 3;
 
 const texto = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
-const links = [...new Set([...texto.matchAll(/https?:\/\/[^\s"')<>]+/g)].map((m) => m[0].replace(/[.,]$/, '')))]
+const links = [...new Set([...texto.matchAll(/https?:\/\/[^\s"')<>]+/g)].map((m) => m[0].replaceAll('&amp;', '&').replace(/[.,]$/, '')))]
   .filter((url) => !IGNORAR.some((r) => r.test(url)));
 
 async function status(url) {

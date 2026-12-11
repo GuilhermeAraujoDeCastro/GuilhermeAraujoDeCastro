@@ -3,13 +3,14 @@ import {resolve,dirname} from 'node:path';
 import {pathToFileURL,fileURLToPath} from 'node:url';
 
 const DAY=86_400_000;
-const COLORS={bg:'#0D1117',border:'#1E3A8A',title:'#3B82F6',accent:'#00E5FF',text:'#C9D1D9'};
+const COLORS={bg:'#0D1117',border:'#1F6FEB',title:'#00BFFF',accent:'#00BFFF',text:'#FFFFFF'};
 const escape=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[char]));
 const integer=(value,label)=>{if(!Number.isSafeInteger(value)||value<0)throw new Error('Valor inválido em '+label);return value;};
-const number=value=>integer(value,'estatística').toLocaleString('pt-BR');
+const number=value=>integer(value,'estatística').toLocaleString('en-US');
 const millis=date=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date+'T00:00:00Z'))||new Date(date+'T00:00:00Z').toISOString().slice(0,10)!==date)throw new Error('Data inválida no calendário');return Date.parse(date+'T00:00:00Z');};
 const shift=(date,days)=>new Date(millis(date)+days*DAY).toISOString().slice(0,10);
-const pretty=date=>date.slice(8,10)+'/'+date.slice(5,7)+'/'+date.slice(0,4);
+const shortDate=date=>new Date(millis(date)).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const pretty=date=>shortDate(date)+', '+date.slice(0,4);
 
 export function profileDate(now=new Date()){
   const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
@@ -124,30 +125,53 @@ function frame(width,height,title,description,body){
 }
 
 export function renderStats(metrics){
-  const rows=[['Repositórios públicos',metrics.repositories],['Estrelas nos projetos',metrics.stars],['Seguidores',metrics.followers],['Contribuições no último ano',metrics.contributions]];
-  const body=`<text x="24" y="32" fill="${COLORS.title}" font-size="18" font-weight="600">Estatísticas do GitHub</text>`+
-    rows.map(([label,value],index)=>{const y=65+index*29;return `<circle cx="28" cy="${y-5}" r="3" fill="${COLORS.accent}"/><text x="42" y="${y}" fill="${COLORS.text}" font-size="14">${label}</text><text x="470" y="${y}" text-anchor="end" fill="${COLORS.text}" font-size="14" font-weight="600">${number(value)}</text>`;}).join('')+
-    `<text x="24" y="189" fill="${COLORS.text}" font-size="11">Dados visíveis no perfil · ${pretty(metrics.asOf)}</text>`;
-  return frame(495,210,'Estatísticas públicas de '+metrics.login,rows.map(([label,value])=>label+': '+number(value)).join('; ')+'. Atualizado em '+pretty(metrics.asOf)+'. Contribuições agregadas exibidas no perfil, não quantidade de commits.',body);
+  const rows = [
+    ['Public repositories', metrics.repositories, 'M3 2h11v13H3a2 2 0 0 1 0-4h11M2 13V4q0-2 2-2M6 5h5'],
+    ['Stars received', metrics.stars, 'M8 1l2.2 4.5 5 .7-3.6 3.5.9 5L8 12.4l-4.5 2.3.9-5L.8 6.2l5-.7Z'],
+    ['Followers', metrics.followers, 'M11.5 4.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 1 1 7 0M1.5 15a6.5 5 0 0 1 13 0'],
+    ['Contributions (365 days)', metrics.contributions, 'M1 8h4m6 0h4M11 8a3 3 0 1 1-6 0 3 3 0 1 1 6 0']
+  ];
+  const body = [cardTitle('Profile overview')];
+  rows.forEach(([label,value,icon],index)=>{
+    const y = 64 + index * 29;
+    body.push(`<path d="${icon}" transform="translate(21 ${y-13})" stroke="${COLORS.accent}" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" fill="none"/>`,
+      `<text x="48" y="${y}" fill="${COLORS.text}" font-size="15">${label}</text>`,
+      `<text x="378" y="${y}" text-anchor="end" fill="${COLORS.text}" font-size="16" font-weight="600">${number(value)}</text>`);
+  });
+  body.push(footer('Updated '+pretty(metrics.asOf)));
+  const description = rows.map(([label,value])=>label+' '+number(value)).join('. ');
+  return frame(400,204,'GitHub overview for '+metrics.login,description+'. Contributions include activity beyond commits.',body.join(''));
+}
+
+function cardTitle(title){
+  return `<text x="20" y="32" fill="${COLORS.title}" font-size="19" font-weight="600">${escape(title)}</text>`;
+}
+
+function footer(label){
+  return `<text x="20" y="184" fill="${COLORS.text}" font-size="13">${escape(label)}</text>`;
 }
 
 export function renderActivity(metrics){
-  const days=metrics.calendar.slice(-31);
-  const left=60,right=976,top=80,bottom=238;
-  const max=4*Math.max(1,Math.ceil(Math.max(...days.map(day=>day.count))/4));
-  const points=days.map((day,index)=>({x:left+index*(right-left)/30,y:bottom-day.count*(bottom-top)/max,...day}));
-  const coords=points.map(point=>point.x.toFixed(2)+','+point.y.toFixed(2)).join(' ');
-  let body=`<text x="24" y="32" fill="${COLORS.title}" font-size="20" font-weight="600">Atividade no GitHub</text><text x="24" y="53" fill="${COLORS.text}" font-size="12">Contribuições por dia · últimos 31 dias</text>`;
-  for(let index=0;index<=4;index++){
-    const y=bottom-index*(bottom-top)/4;
-    body+=`<path d="M${left} ${y}H${right}" stroke="${COLORS.border}" stroke-width="1"/><text x="48" y="${y+4}" text-anchor="end" fill="${COLORS.text}" font-size="11">${number(index*max/4)}</text>`;
+  const days = metrics.calendar.slice(-31);
+  const max = 2 * Math.max(1, Math.ceil(Math.max(...days.map(day=>day.count))/2));
+  const body = [cardTitle('Daily contributions')];
+  const bottom = 143;
+  for(const tick of [0, max/2, max]){
+    const y = bottom - 88 * tick/max;
+    body.push(`<path d="M47 ${y}H380" stroke="${COLORS.border}" opacity=".44"/>`,
+      `<text x="39" y="${y+4}" text-anchor="end" fill="${COLORS.text}" font-size="12">${number(tick)}</text>`);
   }
-  body+=`<polygon points="${left},${bottom} ${coords} ${right},${bottom}" fill="${COLORS.border}" opacity=".35"/><polyline points="${coords}" fill="none" stroke="${COLORS.title}" stroke-width="2"/>`;
-  for(const point of points)body+=`<circle cx="${point.x.toFixed(2)}" cy="${point.y.toFixed(2)}" r="3" fill="${COLORS.accent}"><title>${pretty(point.date)}: ${number(point.count)} contribuições</title></circle>`;
-  for(const index of [0,5,10,15,20,25,30])body+=`<text x="${points[index].x}" y="260" text-anchor="middle" fill="${COLORS.text}" font-size="11">${pretty(days[index].date).slice(0,5)}</text>`;
-  body+=`<text x="24" y="286" fill="${COLORS.text}" font-size="11">Fonte: calendário visível no GitHub · atualizado em ${pretty(metrics.asOf)}</text>`;
-  return frame(1000,305,'Gráfico de atividade de '+metrics.login,days.map(day=>day.date+': '+day.count).join('; '),body);
+  days.forEach(({date,count},index)=>{
+    const height = 88 * count/max;
+    const color = count===max || index===days.length-1 ? COLORS.accent : COLORS.border;
+    body.push(`<rect x="${49+index*10.7}" y="${(bottom-height).toFixed(2)}" width="7.5" height="${height.toFixed(2)}" rx="1.5" fill="${color}"><title>${date}: ${number(count)}</title></rect>`);
+  });
+  const total = days.reduce((sum,day)=>sum+day.count,0);
+  body.push(footer(number(total)+(total===1?' contribution':' contributions')+' in 31 days'),
+    `<text x="380" y="184" text-anchor="end" fill="${COLORS.text}" font-size="13">${shortDate(days[0].date)} – ${shortDate(days.at(-1).date)}</text>`);
+  return frame(400,204,'Daily contributions by '+metrics.login,days.map(day=>day.date+': '+day.count).join('. '),body.join(''));
 }
+
 
 export async function update({login,outputDir,sourceDir,token,fetchImpl,now=new Date()}={}){
   const asOf=profileDate(now);

@@ -29,7 +29,7 @@ test('métricas incluem apenas repositórios públicos do dono e não confundem 
   const data=fixture();data.repositories.push({id:4,private:false,owner:{login:'OutroPerfil'},stargazers_count:200});
   const metrics=publicMetrics(data,login,asOf);
   assert.equal(metrics.repositories,2);assert.equal(metrics.stars,7);assert.equal(metrics.followers,3);assert.equal(metrics.contributions,7);
-  assert.match(renderStats(metrics),/não quantidade de commits/);
+  assert.match(renderStats(metrics),/Contributions include activity beyond commits/);
   assert.throws(()=>publicMetrics({...data,repositories:data.repositories.filter(repo=>repo.id!==2)},login,asOf),/incompleta/);
 });
 test('geração é determinística e uma série totalmente zerada não produz NaN ou Infinity',()=>{
@@ -74,4 +74,16 @@ test('calendário GraphQL válido dispensa HTML e mantém as contagens reais da 
   };
   const loaded=await loadPublicData({login,asOf,now,token:'token-ficticio-de-teste',fetchImpl});
   assert.equal(publicMetrics(loaded,login,asOf).contributions,7);assert(seen.every(url=>new URL(url).hostname==='api.github.com'));
+});
+
+test('profile cards use the same dimensions, English labels and the requested palette',()=>{
+  const metrics=publicMetrics(fixture(),login,asOf);
+  const cards=[renderStats(metrics),renderActivity(metrics)];
+  for(const card of cards){
+    assert.match(card,/viewBox="0 0 400 204"/);
+    assert.deepEqual(new Set(card.match(/#[0-9A-Fa-f]{6}/g)),new Set(['#0D1117','#1F6FEB','#00BFFF','#FFFFFF']));
+  }
+  assert.match(cards[0],/Updated Nov 5, 2026/);
+  assert.match(cards[1],/7 contributions in 31 days/);
+  assert.equal((cards[1].match(/<rect /g)||[]).length,32);
 });

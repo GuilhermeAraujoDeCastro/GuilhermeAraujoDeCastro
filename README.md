@@ -1,204 +1,152 @@
 <div align="center">
-  <img src="assets/cabecalho-lirios.png" width="100%" alt="Guilherme Araujo de Castro" />
+  <img src="assets/profile/header.svg" width="100%" alt="Guilherme Araujo de Castro — Technical Support, Infrastructure and Cybersecurity" />
   <br />
-  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FGuilhermeAraujoDeCastro&amp;label=Visitas+ao+perfil&amp;labelColor=%230d1117&amp;countColor=%231e3a8a&amp;style=for-the-badge" alt="Contador de visitas ao perfil" />
+  <img src="assets/profile/yveltal-shiny.svg" width="43" align="middle" alt="Yveltal" />
+  &nbsp;
+  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FGuilhermeAraujoDeCastro&amp;label=Profile%20Views&amp;labelColor=%230D1117&amp;countColor=%231F6FEB&amp;style=for-the-badge" align="middle" alt="Profile Views" />
+  &nbsp;
+  <img src="assets/profile/mega-greninja.svg" width="38" align="middle" alt="Mega Greninja" />
 </div>
 
-<p align="center">
-  <a href="https://guilhermearaujodecastro.vercel.app/">Portfólio</a> ·
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=guilhermeacastro.2006%40gmail.com" title="Escrever pelo Gmail">E-mail</a> ·
-  <a href="https://www.linkedin.com/in/guilherme-araujo-de-castro/">LinkedIn</a> ·
-  <a href="https://wa.me/5511960706601">WhatsApp</a>
-</p>
+## <img src="assets/profile/poke-ball.svg" width="20" height="20" alt="" /> About Me
 
-<details>
-<summary>🇺🇸 Read in English (Technical Summary)</summary>
+I hold a degree in Systems Analysis and Development from UNIP and work at the intersection of **technical support**, **infrastructure**, and **cybersecurity**. I have hands-on experience providing Tier 1 and Tier 2 support, troubleshooting networks, working with Windows and Linux, maintaining hardware, and automating workflows with **Python**.
 
-I work with Python, automation and web development, with practical experience in tier 1 technical support, hardware maintenance, networking and customer service. My stack includes FastAPI, Flask, C#/.NET Core, JavaScript and SQL, with Firebase for persistence and Playwright and Selenium for browser testing. I am studying Systems Analysis and Development at UNIP and looking for opportunities in IT, support and development. My English is intermediate.
+I study **ethical hacking** (web penetration testing) and **defensive cybersecurity** (blue team and SOC operations). In controlled environments, I audit code, analyze network traffic, and test applications using **Kali Linux**, **Wireshark**, **Zeek**, **Semgrep**, and **Gitleaks**.
 
-</details>
+I’m looking for opportunities in **technical support**, **infrastructure**, or **information security**.
 
-## <img src="assets/itens/poke-ball.png" width="24" height="24" alt="" title="Poké Ball" /> Sobre mim
+## <img src="assets/profile/poke-ball.svg" width="20" height="20" alt="" /> Technologies & Stack
 
-Atuo com Python, automação e desenvolvimento web, somando experiência prática em suporte técnico N1, manutenção de hardware, redes e atendimento. Curso Análise e Desenvolvimento de Sistemas na UNIP e busco oportunidades em TI, suporte e desenvolvimento.
-
-## <img src="assets/itens/great-ball.png" width="24" height="24" alt="" title="Great Ball" /> Tecnologias
-
-### <img src="assets/itens/quick-ball.png" width="20" height="20" alt="" title="Quick Ball" /> Desenvolvimento
+### Development
 
 <p>
-  <img src="assets/icones/py.svg" width="46" height="46" alt="Python" title="Python" />
-  <img src="assets/icones/fastapi.svg" width="46" height="46" alt="FastAPI" title="FastAPI" />
-  <img src="assets/icones/flask.svg" width="46" height="46" alt="Flask" title="Flask" />
-  <img src="assets/icones/cs.svg" width="46" height="46" alt="C#" title="C#" />
-  <img src="assets/icones/dotnet.svg" width="46" height="46" alt="ASP.NET Core" title="ASP.NET Core" />
-  <img src="assets/icones/java.svg" width="46" height="46" alt="Java" title="Java" />
-  <img src="assets/icones/js.svg" width="46" height="46" alt="JavaScript" title="JavaScript" />
-  <img src="assets/icones/html.svg" width="46" height="46" alt="HTML5" title="HTML5" />
-  <img src="assets/icones/css.svg" width="46" height="46" alt="CSS3" title="CSS3" />
+  <strong>Languages &amp; Web</strong><br />
+  <img src="assets/profile/badges/python.svg" alt="Python" />
+  <img src="assets/profile/badges/javascript.svg" alt="JavaScript" />
+  <img src="assets/profile/badges/typescript.svg" alt="TypeScript" />
+  <img src="assets/profile/badges/html5.svg" alt="HTML5" />
+  <img src="assets/profile/badges/css3.svg" alt="CSS3" />
+  <img src="assets/profile/badges/csharp.svg" alt="C#" />
+  <img src="assets/profile/badges/java.svg" alt="Java" />
 </p>
-
-
-### <img src="assets/itens/dusk-ball.png" width="20" height="20" alt="" title="Dusk Ball" /> Dados & Ferramentas
 
 <p>
-  <img src="assets/icones/sql.svg" width="46" height="46" alt="SQL" title="SQL" />
-  <img src="assets/icones/sqlite.svg" width="46" height="46" alt="SQLite" title="SQLite" />
-  <img src="assets/icones/mysql.svg" width="46" height="46" alt="MySQL" title="MySQL" />
-  <img src="assets/icones/pandas.svg" width="46" height="46" alt="pandas" title="pandas" />
-  <img src="assets/icones/firebase.svg" width="46" height="46" alt="Firebase Firestore" title="Firebase Firestore" />
-  <img src="assets/icones/playwright.svg" width="46" height="46" alt="Playwright" title="Playwright" />
-  <img src="assets/icones/selenium.svg" width="46" height="46" alt="Selenium" title="Selenium" />
-  <img src="assets/icones/git.svg" width="46" height="46" alt="Git" title="Git" />
-  <img src="assets/icones/github.svg" width="46" height="46" alt="GitHub" title="GitHub" />
-  <img src="assets/icones/githubactions.svg" width="46" height="46" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="assets/icones/vercel.svg" width="46" height="46" alt="Vercel" title="Vercel" />
-  <img src="assets/icones/netlify.svg" width="46" height="46" alt="Netlify" title="Netlify" />
+  <strong>Frameworks &amp; Libraries</strong><br />
+  <img src="assets/profile/badges/fastapi.svg" alt="FastAPI" />
+  <img src="assets/profile/badges/flask.svg" alt="Flask" />
+  <img src="assets/profile/badges/sveltekit.svg" alt="SvelteKit" />
+  <img src="assets/profile/badges/tailwind-css.svg" alt="Tailwind CSS" />
+  <img src="assets/profile/badges/pygame.svg" alt="Pygame" />
+  <img src="assets/profile/badges/playwright.svg" alt="Playwright" />
+  <img src="assets/profile/badges/pyautogui.svg" alt="PyAutoGUI" />
 </p>
-
-
-### <img src="assets/itens/timer-ball.png" width="20" height="20" alt="" title="Timer Ball" /> Suporte & Infraestrutura
 
 <p>
-  <img src="assets/icones/windows.svg" width="46" height="46" alt="Windows" title="Windows" />
-  <img src="assets/icones/linux.svg" width="46" height="46" alt="Linux" title="Linux" />
-  <img src="assets/icones/ubuntu.svg" width="46" height="46" alt="Ubuntu" title="Ubuntu" />
-  <img src="assets/icones/kalilinux.svg" width="46" height="46" alt="Kali Linux" title="Kali Linux" />
-  <img src="assets/icones/hardware.svg" width="46" height="46" alt="Manutenção de hardware" title="Manutenção de hardware" />
-  <img src="assets/icones/redes.svg" width="46" height="46" alt="Redes" title="Redes" />
-  <img src="assets/icones/active-directory.svg" width="46" height="46" alt="Active Directory" title="Active Directory" />
+  <strong>Code Security &amp; Web Pentest</strong><br />
+  <img src="assets/profile/badges/semgrep.svg" alt="Semgrep" />
+  <img src="assets/profile/badges/gitleaks.svg" alt="Gitleaks" />
 </p>
 
+### Data & Tools
 
 <p>
-  <img src="assets/icones/hubsoft.webp" height="30" alt="Hubsoft" title="Hubsoft" />
-  &nbsp;&nbsp;
-  <img src="assets/icones/olt-cloud.webp" height="36" alt="OLT Cloud" title="OLT Cloud" />
+  <strong>Databases</strong><br />
+  <img src="assets/profile/badges/firebase-firestore.svg" alt="Firebase Firestore" />
+  <img src="assets/profile/badges/supabase.svg" alt="Supabase" />
+  <img src="assets/profile/badges/mysql.svg" alt="MySQL" />
+  <img src="assets/profile/badges/sqlite.svg" alt="SQLite" />
 </p>
 
+<p>
+  <strong>Analytics &amp; Automation</strong><br />
+  <img src="assets/profile/badges/power-bi.svg" alt="Power BI" />
+  <img src="assets/profile/badges/advanced-excel.svg" alt="Advanced Excel" />
+  <img src="assets/profile/badges/ffmpeg.svg" alt="FFmpeg" />
+  <img src="assets/profile/badges/yt-dlp.svg" alt="yt-dlp" />
+  <img src="assets/profile/badges/tesseract-ocr.svg" alt="Tesseract OCR" />
+</p>
 
-## <img src="assets/itens/ultra-ball.png" width="24" height="24" alt="" title="Ultra Ball" /> Projetos
+<p>
+  <strong>Deploy, DevOps &amp; Version Control</strong><br />
+  <img src="assets/profile/badges/git.svg" alt="Git" />
+  <img src="assets/profile/badges/github.svg" alt="GitHub" />
+  <img src="assets/profile/badges/docker.svg" alt="Docker" />
+  <img src="assets/profile/badges/vercel.svg" alt="Vercel" />
+  <img src="assets/profile/badges/netlify.svg" alt="Netlify" />
+</p>
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>Julius</h4>
-      <p>Bot financeiro no Telegram com Python, FastAPI e Firestore. Interpreta textos com regex, calcula valores em centavos inteiros e usa Groq opcionalmente para áudio, imagens e consultas com limite de uso.</p>
-      <p><img src="assets/icones/py.svg" width="28" height="28" alt="Python" title="Python" /> <img src="assets/icones/fastapi.svg" width="28" height="28" alt="FastAPI" title="FastAPI" /> <img src="assets/icones/firebase.svg" width="28" height="28" alt="Firebase Firestore" title="Firebase Firestore" /><br /><a href="https://guilhermearaujodecastro.vercel.app/#case-julius" title="Arquitetura e exemplo offline"><img src="assets/botoes/arquitetura.svg" width="120" alt="Arquitetura e exemplo offline" /></a><br /><sub>Código privado</sub></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>Suporte Pro</h4>
-      <p>Triagem de suporte ISP em HTML, CSS e JavaScript puro. Roteiros, tratativas, macros, histórico local, CSV e cache offline com Service Worker.</p>
-      <p><img src="assets/icones/html.svg" width="28" height="28" alt="HTML5" title="HTML5" /> <img src="assets/icones/css.svg" width="28" height="28" alt="CSS3" title="CSS3" /> <img src="assets/icones/js.svg" width="28" height="28" alt="JavaScript" title="JavaScript" /> <img src="assets/icones/vercel.svg" width="28" height="28" alt="Vercel" title="Vercel" /><br /><a href="https://suporte-pro.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://guilhermearaujodecastro.vercel.app/#case-suporte" title="Estudo de caso"><img src="assets/botoes/caso.svg" width="138" alt="Estudo de caso" /></a><br /><sub>Código privado</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>Controle Financeiro Gamificado</h4>
-      <p>Finanças pessoais com entradas, gastos, orçamento, metas e investimentos. JavaScript, Firebase e Realtime Database, com XP e conquistas para acompanhar o uso.</p>
-      <p><img src="assets/icones/js.svg" width="28" height="28" alt="JavaScript" title="JavaScript" /> <img src="assets/icones/firebase.svg" width="28" height="28" alt="Firebase Realtime Database" title="Firebase Realtime Database" /> <img src="assets/icones/vercel.svg" width="28" height="28" alt="Vercel" title="Vercel" /><br /><a href="https://controle-financeiro-gamificado.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://guilhermearaujodecastro.vercel.app/#case-financeiro" title="Estudo de caso"><img src="assets/botoes/caso.svg" width="138" alt="Estudo de caso" /></a><br /><sub>Código privado</sub></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>Simulador de Batalha Pokémon</h4>
-      <p>Batalhas por turnos em Python com cálculo de dano, ginásios e IA. Interfaces Tkinter e Flask, com equipes e reservas na web.</p>
-      <p><img src="assets/icones/py.svg" width="28" height="28" alt="Python" title="Python" /> <img src="assets/icones/flask.svg" width="28" height="28" alt="Flask" title="Flask" /><br /><a href="https://github.com/GuilhermeAraujoDeCastro/pokemon-battle-simulator" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>Team Builder Pokémon</h4>
-      <p>Times de até seis Pokémon em ASP.NET Core. Análise de fraquezas, sugestões de membros e importação e exportação em JSON.</p>
-      <p><img src="assets/icones/cs.svg" width="28" height="28" alt="C#" title="C#" /> <img src="assets/icones/dotnet.svg" width="28" height="28" alt="ASP.NET Core" title="ASP.NET Core" /> <img src="assets/icones/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" /><br /><a href="https://github.com/GuilhermeAraujoDeCastro/pokemon-team-builder" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>Analisador de Dados Pokémon</h4>
-      <p>Python e pandas para analisar dados da PokéAPI ou de CSV. Gráficos, relatório HTML, painel web e exportação para JSON e SQLite.</p>
-      <p><img src="assets/icones/py.svg" width="28" height="28" alt="Python" title="Python" /> <img src="assets/icones/pandas.svg" width="28" height="28" alt="pandas" title="pandas" /> <img src="assets/icones/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" /><br /><a href="https://extrator-dados-pokemon.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://github.com/GuilhermeAraujoDeCastro/pokemon-data-analyzer" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>Pokémon Games Tracker</h4>
-      <p>Catálogo com progresso, notas e data de conclusão dos jogos. Dados da IGDB, login opcional e modo visitante.</p>
-      <p><img src="assets/icones/js.svg" width="28" height="28" alt="JavaScript" title="JavaScript" /> <img src="assets/icones/firebase.svg" width="28" height="28" alt="Firebase Firestore" title="Firebase Firestore" /> <img src="assets/icones/vercel.svg" width="28" height="28" alt="Vercel" title="Vercel" /><br /><a href="https://pokemon-games-tracker.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://github.com/GuilhermeAraujoDeCastro/pokemon-games-tracker" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>Barbie Movies Tracker</h4>
-      <p>Coleção de filmes com notas, lista para assistir, diário, resenhas e CSV. Permite compartilhar a coleção.</p>
-      <p><img src="assets/icones/js.svg" width="28" height="28" alt="JavaScript" title="JavaScript" /> <img src="assets/icones/firebase.svg" width="28" height="28" alt="Firebase Firestore" title="Firebase Firestore" /> <img src="assets/icones/vercel.svg" width="28" height="28" alt="Vercel" title="Vercel" /><br /><a href="https://barbie-movies-tracker.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://github.com/GuilhermeAraujoDeCastro/barbie-movies-tracker" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>Web Metas</h4>
-      <p>Metas financeiras em fila, com prazos, aportes e comparação de cenários. Orçamento mensal e backup com prévia de importação.</p>
-      <p><img src="assets/icones/js.svg" width="28" height="28" alt="JavaScript" title="JavaScript" /> <img src="assets/icones/firebase.svg" width="28" height="28" alt="Firebase Firestore" title="Firebase Firestore" /><br /><a href="https://web-metas.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://github.com/GuilhermeAraujoDeCastro/goal-queue-planner" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>Corpo Bem</h4>
-      <p>PWA de treinos, água, sono e peso. Treinos personalizados, descanso, metas diárias e recompensas com XP.</p>
-      <p><img src="assets/icones/js.svg" width="28" height="28" alt="JavaScript" title="JavaScript" /> <img src="assets/icones/firebase.svg" width="28" height="28" alt="Firebase Firestore" title="Firebase Firestore" /><br /><a href="https://corpo-bem.vercel.app/" title="Ver site"><img src="assets/botoes/site.svg" width="90" alt="Ver site" /></a> <a href="https://github.com/GuilhermeAraujoDeCastro/corpo-bem" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>Employee Registry</h4>
-      <p>Cadastro em Java com ordenação, agrupamento e cálculo de salários. Modo interativo no terminal, preservando o exercício original.</p>
-      <p><img src="assets/icones/java.svg" width="28" height="28" alt="Java" title="Java" /><br /><a href="https://github.com/GuilhermeAraujoDeCastro/employee-registry" title="Código"><img src="assets/botoes/codigo.svg" width="82" alt="Código" /></a></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>Monitor de Compras</h4>
-      <p>Bot que acompanha preços e publica ofertas no Telegram, com histórico e links de afiliado.</p>
-      <p><img src="assets/icones/py.svg" width="28" height="28" alt="Python" title="Python" /> <img src="assets/icones/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" /> <img src="assets/icones/githubactions.svg" width="28" height="28" alt="GitHub Actions" title="GitHub Actions" /><br /><sub>Em desenvolvimento</sub></p>
-    </td>
-  </tr>
-</table>
+### Support, Infrastructure & Networking
 
-## <img src="assets/itens/premier-ball.png" width="24" height="24" alt="" title="Premier Ball" /> Experiência profissional
+<p>
+  <strong>Operating Systems</strong><br />
+  <img src="assets/profile/badges/windows-11-pro.svg" alt="Windows 11 Pro" />
+  <img src="assets/profile/badges/linux.svg" alt="Linux" />
+  <img src="assets/profile/badges/ubuntu.svg" alt="Ubuntu" />
+  <img src="assets/profile/badges/kali-linux.svg" alt="Kali Linux" />
+  <img src="assets/profile/badges/fedora.svg" alt="Fedora" />
+</p>
 
-- **WSNET** · Analista de Suporte Técnico N1 · 06/2026 a 09/2026
-- **Resolve Lan House & Reparações** · Técnico de TI · 03/2025 a 10/2025
-- **Fórum** · Assistente Administrativo (Estágio) · 01/2024 a 12/2024
+<p>
+  <strong>Networking &amp; Telecom</strong><br />
+  <img src="assets/profile/badges/u2000.svg" alt="U2000" />
+  <img src="assets/profile/badges/olt-cloud.svg" alt="OLT Cloud" />
+  <img src="assets/profile/badges/hubsoft.svg" alt="Hubsoft" />
+  <img src="assets/profile/badges/microsip.svg" alt="MicroSIP" />
+  <img src="assets/profile/badges/tcp-ip.svg" alt="TCP/IP" />
+</p>
 
-## <img src="assets/itens/luxury-ball.png" width="24" height="24" alt="" title="Luxury Ball" /> Formação acadêmica
+<p>
+  <strong>Security &amp; Diagnostics</strong><br />
+  <img src="assets/profile/badges/wireshark.svg" alt="Wireshark" />
+  <img src="assets/profile/badges/zeek.svg" alt="Zeek" />
+  <img src="assets/profile/badges/kismet.svg" alt="Kismet" />
+  <img src="assets/profile/badges/nmap.svg" alt="Nmap" />
+</p>
 
-- **UNIP** · Superior de Tecnologia em Análise e Desenvolvimento de Sistemas · 01/2025 a 12/2026, em andamento.
-- **ETEC** · Técnico em Automação Industrial · 1 ano cursado, curso incompleto.
+<p>
+  <strong>Hardware</strong><br />
+  <img src="assets/profile/badges/desktop-and-laptop-assembly-and-maintenance.svg" alt="Desktop and laptop assembly and maintenance" />
+  <img src="assets/profile/badges/dual-boot-configuration.svg" alt="Dual-boot configuration" />
+  <img src="assets/profile/badges/peripheral-diagnostics.svg" alt="Peripheral diagnostics" />
+</p>
 
-## <img src="assets/itens/master-ball.png" width="24" height="24" alt="" title="Master Ball" /> Certificados e idiomas
+## <img src="assets/profile/poke-ball.svg" width="20" height="20" alt="" /> Featured Projects
+
+### [Julius](https://guilhermearaujodecastro.vercel.app/#case-julius) · `julius-finance-bot`
+
+Julius is a personal finance bot for Telegram built with Python and FastAPI on Vercel. It stores transactions in Firebase Firestore and performs deterministic calculations in integer cents. A multimodal integration with Groq’s LLM API extracts transaction details from receipt images and voice messages.
+
+### [Suporte Pro](https://guilhermearaujodecastro.vercel.app/#case-suporte) · `suporte-pro`
+
+Suporte Pro is an internal web app that helps an internet service provider’s technical support team triage tickets and diagnose network issues.
 
 <p align="center">
-  <img src="assets/certificados/curso-ciberseguranca.svg" width="270" alt="Introduction to Cybersecurity · Cisco Networking Academy" title="Introduction to Cybersecurity · Cisco Networking Academy" />
-  <img src="assets/certificados/curso-power-bi.svg" width="270" alt="Análise de Dados no Power BI · Escola Virtual Bradesco" title="Análise de Dados no Power BI · Escola Virtual Bradesco" />
-  <img src="assets/certificados/curso-banco-dados.svg" width="270" alt="Administrando Banco de Dados · Escola Virtual Bradesco" title="Administrando Banco de Dados · Escola Virtual Bradesco" />
-  <img src="assets/certificados/curso-excel.svg" width="270" alt="Microsoft Excel 2016 Avançado · Escola Virtual Bradesco" title="Microsoft Excel 2016 Avançado · Escola Virtual Bradesco" />
-  <img src="assets/certificados/curso-hardware.svg" width="270" alt="Fundamentos de TI: Hardware e Software · Escola Virtual Bradesco" title="Fundamentos de TI: Hardware e Software · Escola Virtual Bradesco" />
-  <img src="assets/certificados/curso-ingles.svg" width="270" alt="Inglês Intermediário · KNN Idiomas" title="Inglês Intermediário · KNN Idiomas" />
+  <a href="https://guilhermearaujodecastro.vercel.app"><img src="assets/profile/badges/portfolio.svg" alt="Portfolio" /></a>
+  <a href="mailto:guilhermeacastro.2006@gmail.com"><img src="assets/profile/badges/email.svg" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/guilherme-araujo-de-castro/"><img src="assets/profile/badges/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://wa.me/5511960706601?text=Hello%20Guilherme%2C%20I%20saw%20your%20GitHub%20profile%21"><img src="assets/profile/badges/whatsapp.svg" alt="WhatsApp" /></a>
 </p>
 
-## <img src="assets/itens/dive-ball.png" width="24" height="24" alt="" title="Dive Ball" /> Analytics
+## <img src="assets/profile/poke-ball.svg" width="20" height="20" alt="" /> Education & Certifications
+
+### Education
+
+- **UNIP (Universidade Paulista)** · Technologist Degree in Systems Analysis and Development · *Completed (2025 – 2026)*
+- **ETEC** · Technical Course in Industrial Automation · *1 year completed (Incomplete)*
+
+### Certifications & Languages
+
+- **Introduction to Cybersecurity** · Cisco Networking Academy
+- **Data Analysis with Power BI** · Fundação Bradesco (Escola Virtual)
+- **Database Administration** · Fundação Bradesco (Escola Virtual)
+- **Microsoft Excel 2016 Advanced** · Fundação Bradesco (Escola Virtual)
+- **IT Fundamentals: Hardware and Software** · Fundação Bradesco (Escola Virtual)
+- **Intermediate English** · KNN Idiomas
+
+## <img src="assets/profile/poke-ball.svg" width="20" height="20" alt="" /> GitHub Analytics
 
 <p align="center">
-  <a href="https://github.com/GuilhermeAraujoDeCastro?tab=repositories">
-    <img src="assets/analytics/estatisticas.svg" width="495" alt="Estatísticas públicas de Guilherme no GitHub" />
-  </a>
+  <a href="https://github.com/GuilhermeAraujoDeCastro?tab=repositories"><img src="assets/analytics/estatisticas.svg" width="49%" alt="Public repositories, stars, followers and contributions over the past year" /></a>
+  <a href="https://github.com/GuilhermeAraujoDeCastro?tab=overview"><img src="assets/analytics/atividade.svg" width="49%" alt="Daily GitHub contributions over the past 31 days" /></a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/GuilhermeAraujoDeCastro?tab=overview">
-    <img src="assets/analytics/atividade.svg" width="100%" alt="Gráfico de atividade de Guilherme no GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Atualização diária · dados visíveis no GitHub.</sub><br />
-  <a href="https://github.com/GuilhermeAraujoDeCastro?tab=overview">Ver atividade diretamente no GitHub</a>
-</p>
-
-<p align="center">
-  <img src="assets/yveltal-shiny.gif" width="45" alt="Yveltal shiny animado" />
-  <img src="assets/mewtwo.gif" width="45" alt="Mewtwo animado" />
-  <img src="assets/mega-greninja.gif" width="45" alt="Mega Greninja animado" />
-</p>
-
-<img src="assets/rodape.svg" width="100%" alt="" />
