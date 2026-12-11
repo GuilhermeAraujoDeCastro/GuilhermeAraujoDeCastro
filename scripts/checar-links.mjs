@@ -4,6 +4,11 @@ import { readFileSync, existsSync } from 'node:fs';
 // Sites que recusam robô de propósito (não quer dizer que o link quebrou).
 const IGNORAR = [/linkedin\.com/];
 const TENTATIVAS = 3;
+// GitHub returns 404 to anonymous requests for these private repositories.
+const privateProjects = new Set([
+  'https://github.com/GuilhermeAraujoDeCastro/julius-finance-bot',
+  'https://github.com/GuilhermeAraujoDeCastro/suporte-pro',
+]);
 
 const texto = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
 const links = [...new Set([...texto.matchAll(/https?:\/\/[^\s"')<>]+/g)].map((m) => m[0].replaceAll('&amp;', '&').replace(/[.,]$/, '')))]
@@ -13,7 +18,7 @@ async function status(url) {
   for (let i = 1; i <= TENTATIVAS; i++) {
     try {
       const resposta = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'checar-links' } });
-      if (resposta.ok || i === TENTATIVAS) return resposta.status;
+      if (resposta.ok || i === TENTATIVAS || (resposta.status === 404 && privateProjects.has(url))) return resposta.status;
     } catch (erro) {
       if (i === TENTATIVAS) return erro.name;
     }
@@ -24,6 +29,10 @@ async function status(url) {
 const quebrados = [];
 for (const url of links) {
   const codigo = await status(url);
+  if (codigo === 404 && privateProjects.has(url)) {
+    console.log('Private repository, anonymous access unavailable: ' + url);
+    continue;
+  }
   // Qualquer 2xx está no ar (204 também); erro de rede vem como nome (texto), não número.
   if (!(typeof codigo === 'number' && codigo >= 200 && codigo < 300)) quebrados.push(`${codigo}  ${url}`);
 }
